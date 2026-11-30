@@ -1,5 +1,3 @@
-# geometry-calculator
-Geometry Calculator Python
 # Geometry Calculator
 
 Aplikasi sederhana untuk menghitung luas dan
